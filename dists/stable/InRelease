@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Wed, 23 Dec 2026 20:51:24 +0000
+Label: Vesq
+Origin: Vesq
+Suite: stable
+MD5Sum:
+ a1301cbc6fcfa7d1b6477fac551116f6             2570 main/binary-amd64/Packages
+ 3a0326af6255c58c0c63f661b5ecff5c             1362 main/binary-amd64/Packages.gz
+ 1f602e799166c3bfc9e552b3aa6d0623             1432 main/binary-amd64/Packages.xz
+SHA1:
+ b60acad85f3e5eab1cb30370ab7f13d3fcec08d1             2570 main/binary-amd64/Packages
+ 95b602005106aab428f823b8aacf12ca2ff90914             1362 main/binary-amd64/Packages.gz
+ 97e30486f66be555cf1a984e2707a3960f30a936             1432 main/binary-amd64/Packages.xz
+SHA256:
+ 0311c5acae546e05fab8830cfa88e013bfb768bf8c88c2c0ab1b7834461dac36             2570 main/binary-amd64/Packages
+ 88fa3bb44a94a4886b52410030b8195f3ce83c5fd71013eca5c528b9c8b86e33             1362 main/binary-amd64/Packages.gz
+ 6625d5c6da9fbcfe0705100a84beb18a2f29e8ec31806a4fc6b5c8a04b595946             1432 main/binary-amd64/Packages.xz
+SHA512:
+ 7011bce06ce6e992a05f9ca947d5ecd2e02ec7abacacd33eb48237606f2e1cd68daefd0b26c73a3ae8642211320a0698ca3c34ca662ead7d588a6146c3f5bf4b             2570 main/binary-amd64/Packages
+ 10f5e5970122d2ef6df41e6a9675f887f89873dace13678bfb26b175437abca7eca9ccabd4e233cbf8927c3ffec481483924d25116233a6749f0c673e0e956f4             1362 main/binary-amd64/Packages.gz
+ 625348d71c84a5c2d4d8e6bc5ba3baa37a2193e09c40859bb08798305680c1a81c589f211658892196089dc27ec3194252fcb6ad575b81999037c2fc639810e6             1432 main/binary-amd64/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQf0oGZQUrzOvFZX1ijoy0wky+z7gUCayw0TAAKCRCjoy0wky+z
+7uREAP4jP3vxSjsxgBlRSEaDMRmYHRQKIjQ/hkOIFXcLWlwp9AD/Rci/89BCVbl4
+oLvfPKw0a2oEHnfKAKSKfmEHqkTAaQA=
+=We5Z
+-----END PGP SIGNATURE-----

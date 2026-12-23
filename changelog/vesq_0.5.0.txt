@@ -1,0 +1,14 @@
+0.5
+- Updates: new versions of Vesq now arrive in Update Manager.
+- Move In: bring your files from Windows or another Linux. You check exactly what comes along: single folders, games, app data, bookmarks and the wallpaper.
+- Screen recording: press Super+Shift+R, or choose Video in the snipping tool. A recording can also become a GIF.
+- Match my wallpaper: Vesq can pick the color scheme that fits your picture. Turn it on in Colors and icons.
+- Four more color schemes: Gold, Lime, Indigo and Magenta.
+- Volume for each app in quick settings. Turn it on in Taskbar.
+- Game mode: mutes notifications, turns off effects and uses full power during a game. Turn it on in Games.
+0.4
+- Ten color schemes for windows, menus, folders, icons and the wallpaper.
+- App Setup: check the apps you want and install them all at once.
+- Windows programs run out of the box, with Wine built in.
+0.3
+- Circles for built-in apps, and the real logo for every other app.
