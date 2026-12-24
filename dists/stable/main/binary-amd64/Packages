@@ -1,23 +1,5 @@
 Package: vesq-branding
 Architecture: all
-Version: 0.5.0
-Priority: optional
-Section: x11
-Source: vesq
-Maintainer: Vesq <vesq@localhost>
-Depends: vesq-desktop (>= 0.5), mintsystem, plymouth, plymouth-label, mintwelcome, mint-artwork
-Recommends: vesq-updates
-Filename: pool/main/vesq-branding_0.5.0_all.deb
-Size: 3578306
-MD5sum: f7d97e21a8ae23842d35f5cbc952af3b
-SHA1: 7b95a13f95c14ec712a6bd7f7e962f8eb20de498
-SHA256: 7be6bb9d1d5b036350be679a62d84203ef6c44b96a57b85d14980ad62b00fe68
-SHA512: 9b42c5d786b2abaef7bef96d0c585c9f064a9001136ba76967f78f17106ae1b3436e129c85a5bc0d79b7b41a4867f1598b355734a89cffe0c680d746054889eb
-Description: Vesq look and first-start setup
- Wallpapers, boot animation, names and the welcome screen.
-
-Package: vesq-branding
-Architecture: all
 Version: 1.0.0
 Priority: optional
 Section: x11
@@ -52,25 +34,23 @@ SHA512: 06723caeb1ab0c795217821fb647884239c2bf1ccce0a9e0fde0bb0aa6d200149ec43a00
 Description: Vesq look and first-start setup
  Wallpapers, boot animation, names and the welcome screen.
 
-Package: vesq-desktop
+Package: vesq-branding
 Architecture: all
-Version: 0.5.0
+Version: 1.5.0
 Priority: optional
 Section: x11
 Source: vesq
 Maintainer: Vesq <vesq@localhost>
-Depends: cinnamon (>= 6.4), python3, python3-gi, python3-gi-cairo, python3-pil, python3-xlib, gir1.2-gtk-3.0, gir1.2-notify-0.7, tesseract-ocr, pkexec | policykit-1, rfkill, pulseaudio-utils, network-manager, curl, gpg, flatpak, libnotify-bin, ffmpeg, gir1.2-xapp-1.0, gir1.2-gdkpixbuf-2.0, mint-themes, mint-y-icons
+Depends: vesq-desktop (>= 1.0), vesq-terminal, mintsystem, plymouth, plymouth-label, mintwelcome, mint-artwork
 Recommends: vesq-updates
-Filename: pool/main/vesq-desktop_0.5.0_all.deb
-Size: 13814300
-MD5sum: 42ee0ce7c13ebaf293e033955e65e2a2
-SHA1: 38d3470367ce561d4b435a7f86d472e91c36272f
-SHA256: 4338abc85e8d04168d79c122d438eba4649d543ee935757931b8bc47b7327d7c
-SHA512: 1cd7e066211c4b8db65f3009918eae1e9f9fc9d839a19942ba4d434af9aba31736573be62eb60d93705f14b025f7133c67421caa1a447290878db5b109d8941a
-Description: Vesq desktop for Cinnamon
- Fluid motion, taskbar looks, round icons, snipping tool, clipboard history,
- emoji picker, quick search, snap layouts, color schemes, App Setup, screen recording,
- game mode, moving in from another system and the sundown command.
+Filename: pool/main/vesq-branding_1.5.0_all.deb
+Size: 3706306
+MD5sum: 5b61d994cf8af4ee607c7b0399934252
+SHA1: c847168f97cda585bd8236499bd0df3cc687648c
+SHA256: bc7dd762b34cb369c0797591826837b30b4783e349ffcd92748c68fda9c332ec
+SHA512: 3c966c9f3e425ff383c78dba0d4312c1cf4fce486fa72dff6948b73903eb08a1f680e7c5eca11e88581f74d1ac432272a2fcd4ff1a27ac4fb094853931ba892f
+Description: Vesq look and first-start setup
+ Wallpapers, boot animation, names and the welcome screen.
 
 Package: vesq-desktop
 Architecture: all
@@ -112,6 +92,26 @@ Description: Vesq desktop for Cinnamon
  emoji picker, quick search, snap layouts, color schemes, App Setup, screen recording,
  game mode, moving in from another system and the sundown command.
 
+Package: vesq-desktop
+Architecture: all
+Version: 1.5.0
+Priority: optional
+Section: x11
+Source: vesq
+Maintainer: Vesq <vesq@localhost>
+Depends: cinnamon (>= 6.4), python3, python3-gi, python3-gi-cairo, python3-pil, python3-xlib, gir1.2-gtk-3.0, gir1.2-notify-0.7, tesseract-ocr, pkexec | policykit-1, rfkill, pulseaudio-utils, network-manager, curl, gpg, flatpak, libnotify-bin, ffmpeg, gir1.2-xapp-1.0, gir1.2-gdkpixbuf-2.0, mint-themes, mint-y-icons
+Recommends: vesq-updates, vesq-terminal
+Filename: pool/main/vesq-desktop_1.5.0_all.deb
+Size: 14274082
+MD5sum: d59fca9998857afecc2bf931e4b1caed
+SHA1: 8e70d78ede8db7d8330894e91c0adefb5ee8344c
+SHA256: f05ed5a8870579e9474dcbf2c1fc899fbdd5f59f5b29103bb289d14c540f78cc
+SHA512: 94d8dba09d07ce01cd075f81934475ccc326a4b58e1a281fa88327b15cbf2701725e5238439fa81eecb299a8b3b14da88802fd26268946b234ccf365873978bd
+Description: Vesq desktop for Cinnamon
+ Fluid motion, taskbar looks, round icons, snipping tool, clipboard history,
+ emoji picker, quick search, snap layouts, color schemes, App Setup, screen recording, clips,
+ game mode, moving in from another system and the sundown command.
+
 Package: vesq-snapshots
 Architecture: all
 Version: 1.0.0
@@ -146,6 +146,25 @@ MD5sum: eb3fd7e247784634fe6c99133642a2eb
 SHA1: 8169b545fbcbad1e96f380a70f74a7184020f83e
 SHA256: 0755782400ca6a8d1a6aeee89a30bb45b796cb245f29143ddccedc8c248ada1c
 SHA512: 214c0018657fa778d2e4b533854744c1b4ee276b2db266e0e0e4b25e04275ac35204c9e6d555020e948d7e77449d88c8b69b55b2a0626474700c99e6d1c43f46
+Description: Undo any update of Vesq
+ Keeps a snapshot of the system from before each update, lists them in the startup menu, and
+ goes back to one of them. Works on a Btrfs disk, which new installs of Vesq use.
+
+Package: vesq-snapshots
+Architecture: all
+Version: 1.5.0
+Priority: optional
+Section: admin
+Source: vesq
+Maintainer: Vesq <vesq@localhost>
+Depends: python3, btrfs-progs, vesq-desktop (>= 1.0), pkexec | policykit-1, util-linux
+Recommends: timeshift, vesq-updates
+Filename: pool/main/vesq-snapshots_1.5.0_all.deb
+Size: 139880
+MD5sum: 2ad76575ca84e94b5556fe0d39941ea5
+SHA1: 30c302ffa558cc35dcbca6a0ddfa0918cd777a5d
+SHA256: 858358f96bd58b7de96cbb41fffe9ade946e93758e315a605e92bab504ca7cd9
+SHA512: cf999764c086421abbfb477a5d86b08daf1d8815b0a2c0bffcebf07c7bb6a68955029144a609b6d607a4bf5d0b3c491282c2072eb49e923a23bae921c2734dc1
 Description: Undo any update of Vesq
  Keeps a snapshot of the system from before each update, lists them in the startup menu, and
  goes back to one of them. Works on a Btrfs disk, which new installs of Vesq use.
@@ -188,23 +207,24 @@ Description: Vesq terminal
  Kitty with Vesq's colors, tabs and split view, normal copy and paste, and a short prompt
  that shows the folder and the state of a Git project. Contains Starship.
 
-Package: vesq-updates
-Architecture: all
-Version: 0.5.0
+Package: vesq-terminal
+Architecture: amd64
+Version: 1.5.0
 Priority: optional
-Section: admin
+Section: x11
 Source: vesq
 Maintainer: Vesq <vesq@localhost>
-Depends: ca-certificates, apt (>= 2.4)
-Filename: pool/main/vesq-updates_0.5.0_all.deb
-Size: 1890
-MD5sum: 013b7be90b3a6431819a4ee4b5b51a41
-SHA1: 8c18b67e54315c4810a98c89f3e19a107438ba95
-SHA256: c30a7ce938ce372765bf6c003728b62960842096d6b1dd2fc7c60dc9f6953f35
-SHA512: e88c3473c66167cfd84c6a3d4697a145852a1f296a676af6a09cfc8e5b4472140ef120750e6deb6a4380acc7848c2247d9f517aee5c22e824b3b113fe9656ced
-Description: Brings new versions of Vesq through Update Manager
- Adds Vesq's own update server and the key that its updates are signed with.
- That server can only provide packages whose names start with vesq-.
+Depends: vesq-desktop (>= 1.0), kitty, fonts-jetbrains-mono, gnome-terminal
+Recommends: vesq-updates
+Filename: pool/main/vesq-terminal_1.5.0_amd64.deb
+Size: 4134746
+MD5sum: 2f48a25236c5747d05c4316f0b02aab6
+SHA1: 0f4609651491aaf822a86e7b5a57b0c85a9e6317
+SHA256: 273c5dfacd33124ea4225cc2d488684eaa36e00fe2c701c5754f9aadbfa69862
+SHA512: 42d89ccad5bb8e4741cdee57e76682a215bb764e69fe4157a004cc96f2c80763859141c0734c66ace96537163ae25a1d9ab8b6c8d251bb6b00cf125238e6c13c
+Description: Vesq terminal
+ Kitty with Vesq's colors, tabs and split view, normal copy and paste, and a short prompt
+ that shows the folder and the state of a Git project. Contains Starship.
 
 Package: vesq-updates
 Architecture: all
@@ -238,6 +258,24 @@ MD5sum: fc79364c364cd17cbbd35138e3d5ad17
 SHA1: 5e8782f3a827c6436172c0f2a6475859c246c1e0
 SHA256: 5398a28c90c9823395ad3b871d58d599ab2618be8d673ab86a8eccbaf47b0c0f
 SHA512: 7ec77b2cc87933915dd224015ba84ccbef7141ed1920364df8de11a8e37a649d12245ba98295ccd8bd22a836649f08df6c7d33a825f19cc1856f4225306e3d5f
+Description: Brings new versions of Vesq through Update Manager
+ Adds Vesq's own update server and the key that its updates are signed with.
+ That server can only provide packages whose names start with vesq-.
+
+Package: vesq-updates
+Architecture: all
+Version: 1.5.0
+Priority: optional
+Section: admin
+Source: vesq
+Maintainer: Vesq <vesq@localhost>
+Depends: ca-certificates, apt (>= 2.4)
+Filename: pool/main/vesq-updates_1.5.0_all.deb
+Size: 1906
+MD5sum: c49d9a431be1d7ab750afd4b998d6b05
+SHA1: 1692e30083c590d53d4f66d6bc4460e55b25fe50
+SHA256: 4432a16436cf93f994f1f3a4c107c438ce876521a0e0e57ea1200819c2aac821
+SHA512: 9fa1d20ff9184480ff76ed64baa572cd4762d6f7a8f151c3adc555591c0e98facb7ac3a46bf347603a687fe555373a9ec2d80905b0211006a5945be38dcf65f1
 Description: Brings new versions of Vesq through Update Manager
  Adds Vesq's own update server and the key that its updates are signed with.
  That server can only provide packages whose names start with vesq-.

@@ -5,30 +5,30 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 24 Dec 2026 07:07:34 +0000
+Date: Thu, 24 Dec 2026 16:53:51 +0000
 Label: Vesq
 Origin: Vesq
 Suite: stable
 MD5Sum:
- 1420b4d6b5a6f26088a34d2f6b2fc0d4            11022 main/binary-amd64/Packages
- 30a13c53ae35197ffb5fb2650cec218e             3590 main/binary-amd64/Packages.gz
- e3c8a92826e1e27632c0e8b12dde34c4             3404 main/binary-amd64/Packages.xz
+ aef105b49ccf00cbdc4ee88649426d25            12685 main/binary-amd64/Packages
+ bb5218e2d80214389029065c4ca356d7             3943 main/binary-amd64/Packages.gz
+ c3c45714986fe4831692ffce597d71e0             3712 main/binary-amd64/Packages.xz
 SHA1:
- 9afb8556f0f8f7bf783af21c81df136dee820918            11022 main/binary-amd64/Packages
- 738dc7a2d4a6098ebd8826186a5a03523ebaa872             3590 main/binary-amd64/Packages.gz
- aa0655577fcb72503cdace0ea8cf2c1897b7145f             3404 main/binary-amd64/Packages.xz
+ 515d43fc4e7ba0d5203f931dc7d64a51dfa74cb8            12685 main/binary-amd64/Packages
+ 8d7d0b3b7c75a0af5203b73963516db8bca70ed7             3943 main/binary-amd64/Packages.gz
+ b3a7f38898ae678880c59b13b2ed42d90d62702a             3712 main/binary-amd64/Packages.xz
 SHA256:
- 10a653aecd12b23f9572c1d5c733724e46fcfe10afcf0ccdea6d520c738e2757            11022 main/binary-amd64/Packages
- f3c5de414e4bdbdd514ae899ab2c702251f201e1205566099d5b73ecbdc91e35             3590 main/binary-amd64/Packages.gz
- 86778ef7a27b5e943b8ac3e89f593f25e8eaf9c74f80f1a052cda188912eb821             3404 main/binary-amd64/Packages.xz
+ 08ba79801947df123552035511961ed1c090265e7e1287030b755374afa822f0            12685 main/binary-amd64/Packages
+ 7c91403e4065af2af9b5cc393e2fb028f6c5bd1f5cc2a8b075cb4b154ed1e24b             3943 main/binary-amd64/Packages.gz
+ 383fbd03c32cebe4dabd806f93d1c153c6199e9ad408a43be4d4ada9b4f2aef5             3712 main/binary-amd64/Packages.xz
 SHA512:
- 1e7f1b10ea3e1a435b4a12e37ce0ccf242c6f81c4c45117e4ec047da6db7b27802db8d76b0caadcaca42d1780660ee3e7782cef9349862985bebb6d8c457e363            11022 main/binary-amd64/Packages
- 4ab4c38291c2e03d1d44c9485b0c25933a3b580000ce4224b37f125b0cca3a170ad56465ed173843d114d8f014354406a0abe1f8ac91ae2c11dcb7095dbb2993             3590 main/binary-amd64/Packages.gz
- 7bb29ed10a05cf1c05a422262998ab9471465b86db231ecd95cdfdf9f820e83bbe3f6d27b12883bfc65e64f9a7eb683f3134a33a496695f0142568e8ea80a700             3404 main/binary-amd64/Packages.xz
+ 67227cfd04795d0dfa5bb1258f828dbb1d2847ea6ef4c872d2f32b7a43d1dbd965cc383823bff9d39c17c685511046e4f963b92dc1a2414e49cd1049beb612ec            12685 main/binary-amd64/Packages
+ c1cf0cc7091d5e1484ea12cc57b19b4d3d0f109cafbae41bbf60e6b47ebc13474d70e371112adc8cc2c2226bb4a7481b22270afa32c2e27ac0541ea2a47c05a4             3943 main/binary-amd64/Packages.gz
+ 237b392479dae76c3d235aaa835127383c049bb1a1f1eb844bc70b0c3425752685163306963b611cfc81955f56129402feb2014368286bb69b9155ef663da241             3712 main/binary-amd64/Packages.xz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQf0oGZQUrzOvFZX1ijoy0wky+z7gUCayzEtgAKCRCjoy0wky+z
-7tDIAQCcd8/AxjmLdgCh3YnAo4NdaBmbhUisGSBa5n4YkBdu9wD9GypI75JWy16g
-1EwW/EBs+3egIoKvu2dS2X5Vpfn+ugs=
-=4eeA
+iHUEARYKAB0WIQQf0oGZQUrzOvFZX1ijoy0wky+z7gUCay1OHwAKCRCjoy0wky+z
+7kY5APwJi2fUNRi4EwopaLwovm4JSXcK6f8VI6+dF5oHslJpUgEAocj+qBc962GK
+xp1kAzgZTc1QeD5+sIIuTA7/y3TIvw0=
+=SXAu
 -----END PGP SIGNATURE-----
