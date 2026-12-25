@@ -2,23 +2,23 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 24 Dec 2026 22:59:41 +0000
+Date: Fri, 25 Dec 2026 00:03:56 +0000
 Label: Vesq
 Origin: Vesq
 Suite: stable
 MD5Sum:
- 633a58081079c81c609fd3bef8e303c6            12692 main/binary-amd64/Packages
- e12ba99caad8fe371585fd0f6d94a8d3             3937 main/binary-amd64/Packages.gz
- bba58a5e75037c211fcb710d16c5fe05             3708 main/binary-amd64/Packages.xz
+ 2ff62611c6ad832ba5cdf10b84e4c565            12699 main/binary-amd64/Packages
+ 204e5a4a5e5f004fa53859ca678869c8             3930 main/binary-amd64/Packages.gz
+ b0c0b433e698847f5347a49e8d5bfeaf             3704 main/binary-amd64/Packages.xz
 SHA1:
- 81b4faf5b18a0efcafc50594df7f9ff953823cb3            12692 main/binary-amd64/Packages
- 20a23e294d92fac5ae8c45834c2fd9ca765cac8e             3937 main/binary-amd64/Packages.gz
- e1b4fa2694bf65a5cebdaf322b03134cc0b1dd59             3708 main/binary-amd64/Packages.xz
+ dd30ee5a377b9b55c28cb7234a5b3c064cb40176            12699 main/binary-amd64/Packages
+ 6de5411504a982ac8529a50347a99e457cf2ea5c             3930 main/binary-amd64/Packages.gz
+ c920fb139812df1949964935aa9fa11b10d287e4             3704 main/binary-amd64/Packages.xz
 SHA256:
- 12097fbcc5c376cbfbbe23d4e73b6bfa4facc02435eff1636704b6439b04fb96            12692 main/binary-amd64/Packages
- b8b0c1de27d456a9ccb554309f931d33d1023f03259f2a0f60db5e4358ca4d7e             3937 main/binary-amd64/Packages.gz
- 6f58b22f43271cd5b90a66fce21c070b9bcd50804ec547c0aaab5a683c7722ca             3708 main/binary-amd64/Packages.xz
+ 1b8b40c106fbae1b9373874fdc3d9e95b56d6aca5b09919fb9c0ee8ee1af27d7            12699 main/binary-amd64/Packages
+ c0049a410ffe8b581dae942824a736f0a00ded4343509f0f47f4a2a30f26ebef             3930 main/binary-amd64/Packages.gz
+ 9aac321ca66753bc3adac7bbf70048d5b48bd80334858c5350e2b966dc6d46ef             3704 main/binary-amd64/Packages.xz
 SHA512:
- 85c8db7571b0755e4c0c10e4cb7eae91ef744495d1ec4d33d505e13b23be484f5dcd2d514243e9293585c21e8b68501a9934e27bdb0cc9dd994c4b5d7fe8696f            12692 main/binary-amd64/Packages
- 2a4b580ec181d32208262e851ec1812adcd90884a64944b1778cf4b553ae16ece075f21fe6fa5680b2615f02be26261387dc52ee0439b4250ef8e7f303097455             3937 main/binary-amd64/Packages.gz
- bba958409f9091a5cbbab3dc4e951e3b4a7ca35c2a689efcc91a52d981ea21a2a31ea296ecfb0ec4326d2c7ca27416dcb685e2d11b34e6431adf3bd3fb2e0d23             3708 main/binary-amd64/Packages.xz
+ 35b1d4f4b23dbbfc75ee570952db8aa0b847c42fbc771cd06cc2b99344ecef8ca825d86a5c9bd46935b7d84ff0eaa8c6b4a6ec8658821a2d3d7695a8688c15f8            12699 main/binary-amd64/Packages
+ ef64e8601ad50788d3e884154ed7ed3690cb9a35e171e1ba3f44ea107702be0d068286f3a783804cc91589761788dc305b0620105f3a50e7b9caee12ae8351e0             3930 main/binary-amd64/Packages.gz
+ 8f7695ffcd51d3f777fd7e3cb3d64212ece5c61af19540c1f74acc7bb4141249c147de9ea8f6b5d6a7a2c4cf7c7cadb2181ac66367bbe36e6b4cd3c136b6c639             3704 main/binary-amd64/Packages.xz

@@ -1,0 +1,47 @@
+1.5.2
+- The installer no longer stops when your files were saved to another drive on an earlier day. It puts them back like any others.
+- One USB drive is enough to start over: if the drive that Vesq starts from has a second partition, your files can be saved there while the old system is erased.
+1.5.1
+- The installer finds your graphics card. If it is from NVIDIA, it asks whether to install the right driver, in the version that works with Secure Boot. AMD and Intel need nothing extra.
+- If an NVIDIA card still runs without its driver, the first setup says so and takes you there.
+1.5
+- Clips: press Super+Alt+G to save the last 30 seconds of your screen with its sound. Turn it on once, in quick settings or with Super+Alt+R, and it stays on until you turn it off. The graphics chip does the work, so games keep their speed. Length and microphone are in Vesq Settings, Clips.
+- Lighter: the desktop is much quieter when nothing happens, and clipboard history, search and extra terminal windows need less memory.
+- Screen recording uses the graphics chip when it can, so the processor stays free for what you are recording.
+- Pictures copied from any app now show up in the clipboard history.
+1.1
+- Bringing your files along is now a step of the installer. It finds Windows or another Linux by itself, asks what to take, and puts it in place while Vesq installs. Skip it with one click.
+- No second drive needed: Vesq can be installed next to the old system and copy your files straight over.
+- Everything lands where it belongs: photos in Pictures, songs in Music, papers in Documents. App data goes where the Linux version of the app looks for it.
+- Changing colors, or between light and dark, now fades the whole screen every time.
+- Apps in the launcher, and every list and grid of Vesq, light up when you point at them.
+1.0
+- Undo any update: on new installs, Vesq keeps a snapshot from before each update. Go back in Vesq Settings, Snapshots, or from the startup menu if Vesq does not start.
+- Search in Vesq Settings: start typing to find any setting.
+- The title bar buttons show their symbols: close, maximize and minimize. For plain circles, turn them off in Vesq Settings, Windows.
+0.7
+- A new terminal in Vesq's colors, with tabs, split view, normal copy and paste, and a short prompt that shows what changed in a project. The old one is still there as Classic Terminal.
+- Auto-tiling: every window gets its own part of the screen. Turn it on in quick settings or with Super+Y.
+- Vesq has its own sounds.
+- Files is simpler on new installs: the menu bar shows when you press Alt.
+0.6
+- A new look: a floating dock, a slim top bar, and window buttons made of the three circles of the logo. If you already had Vesq, you keep your taskbar. Switch in Vesq Settings, Dock and taskbar.
+- The launcher: press Super for every app as a round icon, and type to search.
+- The setup asks what you use the device for, and picks fitting apps and settings.
+- Menus, search, clipboard, emoji picker and window previews glide open and closed.
+- Vesq's own window themes in 14 colors, instead of Mint's.
+- Fixed: the snipping tool could, very rarely, cover the screen and stop reacting.
+0.5
+- Updates: new versions of Vesq now arrive in Update Manager.
+- Move In: bring your files from Windows or another Linux. You check exactly what comes along: single folders, games, app data, bookmarks and the wallpaper.
+- Screen recording: press Super+Shift+R, or choose Video in the snipping tool. A recording can also become a GIF.
+- Match my wallpaper: Vesq can pick the color scheme that fits your picture. Turn it on in Colors and icons.
+- Four more color schemes: Gold, Lime, Indigo and Magenta.
+- Volume for each app in quick settings. Turn it on in Taskbar.
+- Game mode: mutes notifications, turns off effects and uses full power during a game. Turn it on in Games.
+0.4
+- Ten color schemes for windows, menus, folders, icons and the wallpaper.
+- App Setup: check the apps you want and install them all at once.
+- Windows programs run out of the box, with Wine built in.
+0.3
+- Circles for built-in apps, and the real logo for every other app.
